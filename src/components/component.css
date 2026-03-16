@@ -1,0 +1,55 @@
+.item {
+    border: 1px solid;
+    border-radius: 12px;
+    border-color: rgb(0, 255, 242);
+    color: rgb(0, 255, 242);
+    background-color: rgb(94, 94, 94);
+    max-width: 500px;
+    min-width: 300px;
+    padding: 30px;
+}
+
+.list{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px 20px;
+    gap: 40px;
+    justify-content: center;
+}
+
+.filter {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.control label {
+  color: #00ffff;
+  font-weight: 600;
+}
+
+.control select {
+  background: #555;
+  color: #00ffff;
+  border: 2px solid #00ffff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+}
+
+.control select:hover {
+  background: #666;
+}
+
+.control select:focus {
+  box-shadow: 0 0 6px #00ffff;
+}
